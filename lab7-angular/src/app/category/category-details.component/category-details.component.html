@@ -1,0 +1,20 @@
+<h2>Category Details</h2>
+
+<button [routerLink]="['/api/categories', category.id, 'elements', 'add']">
+  Add element
+</button>
+
+<ul>
+  <li *ngFor="let e of elements">
+    {{ e.name }}
+
+    <button [routerLink]="['/api/categories', category.id, 'elements', e.id]">
+      Details
+    </button>
+    <button
+      [routerLink]="['/api/categories', category.id, 'elements', e.id, 'edit']">
+      Edit
+    </button>
+    <button (click)="deleteElement(e.id)">Delete</button>
+  </li>
+</ul>

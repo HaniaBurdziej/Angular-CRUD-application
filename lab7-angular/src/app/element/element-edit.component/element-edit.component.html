@@ -1,0 +1,9 @@
+<h2>Edit element</h2>
+
+<form (ngSubmit)="update()">
+  <input [(ngModel)]="element.name" name="name" required>
+  <br><br>
+  <input [(ngModel)]="element.amount" name="amount">
+  <br><br>
+  <button type="submit">Update</button>
+</form>

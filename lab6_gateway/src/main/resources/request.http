@@ -1,0 +1,94 @@
+
+### Create category: Electronics
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Electronics"
+}
+
+
+### Create category: Books
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Books"
+}
+
+### Get all categories (LIST DTO)
+GET http://localhost:8080/categories
+
+
+### Get single category (READ DTO)
+GET http://localhost:8080/categories/473a64f6-de3d-4eba-a341-1d93efe066a0
+
+### Update category
+PUT http://localhost:8080/categories/473a64f6-de3d-4eba-a341-1d93efe066a0
+Content-Type: application/json
+
+{
+  "name": "Updated Category"
+}
+
+### ELEMENT REQUESTS
+
+### Add element to Electronics category
+POST http://localhost:8080/categories/1b0d9d2b-214d-4b55-abc1-df58048639b6/elements
+Content-Type: application/json
+
+{
+  "name": "Laptop",
+  "amount": 3
+}
+
+
+### Add another element to Electronics
+POST http://localhost:8080/categories/473a64f6-de3d-4eba-a341-1d93efe066a0/elements
+Content-Type: application/json
+
+{
+  "name": "Phone",
+  "amount": 4
+}
+
+### Update element
+PUT http://localhost:8080/categories/473a64f6-de3d-4eba-a341-1d93efe066a0/elements/2c4b0b39-0b1a-49e9-9983-0c5af09573fa
+Content-Type: application/json
+
+{
+  "name": "laptop",
+  "amount": 1
+}
+
+
+### Get elements of category
+GET http://localhost:8080/categories/473a64f6-de3d-4eba-a341-1d93efe066a0/elements
+
+### Get element
+
+GET http://localhost:8080/categories/473a64f6-de3d-4eba-a341-1d93efe066a0/elements/2c4b0b39-0b1a-49e9-9983-0c5af09573fa
+
+
+### ERROR HANDLING
+
+### Get elements from non-existing category
+GET http://localhost:8080/categories/00000000-0000-0000-0000-000000000000/elements
+
+{
+  "name": "Invalid",
+  "amount": 5
+}
+
+
+### DELETE
+
+### Delete element
+DELETE http://localhost:8080/categories/473a64f6-de3d-4eba-a341-1d93efe066a0/elements/2c4b0b39-0b1a-49e9-9983-0c5af09573fa
+
+### Delete category
+DELETE http://localhost:8080/categories/473a64f6-de3d-4eba-a341-1d93efe066a0
+
+
+
+

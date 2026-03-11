@@ -1,0 +1,9 @@
+<h2>Add element</h2>
+
+<form (ngSubmit)="save()">
+  <input [(ngModel)]="element.name" name="name" required>
+  <br><br>
+  <input [(ngModel)]="element.amount" name="amount">
+  <br><br>
+  <button type="submit">Save</button>
+</form>

@@ -1,0 +1,6 @@
+<h2>Edit category</h2>
+<form *ngIf="category" (ngSubmit)="update()">
+  <input [(ngModel)]="category.name" name="name" required>
+  <br><br>
+  <button type="submit">Update</button>
+</form>
